@@ -300,7 +300,7 @@ const PROYECTOS = [
     descripcion: "Generé proyecto AutoCad Plant con los P&ID para una planta de blanqueo y desodorización de sebo.",
     rol: "Ingeniería de detalles",
     entregables: ["P&ID", "Listado de elementos"],
-    horas: 70.8,
+    horas: 124.8,
     horasNota: "de dibujo",
     imagen: "../../../Imagenes/AutoCad/portada-blanqueo-desodorizacion-sebo2.png"
   }
@@ -310,7 +310,7 @@ const PROYECTOS = [
     descripcion: "Actualización de los P&ID para una planta de refinado de aceite vegetal batch a la que se le realizaron mejoras de procesos varias.",
     rol: "Ingeniería de detalles",
     entregables: ["P&ID", "Listado de elementos"],
-    horas: 1.3,
+    horas: 5.5,
     horasNota: "de dibujo",
     imagen: "../../../Imagenes/AutoCad/portada-modificaciones-batch.png"
   }
